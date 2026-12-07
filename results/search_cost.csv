@@ -1,0 +1,16 @@
+stage,simulations,core_hours,max_memory_GB
+test set,1000,0.54,0.7
+"training, random",6000,3.33,0.73
+"training, active round 1",558,0.16,0.74
+"training, active round 2",583,0.17,0.63
+"training, active round 3",584,0.2,0.7
+"training, active round 4",592,0.18,0.6
+shortlist,110,0.01,0.06
+exhaustive sweep,2352,0.32,0.07
+fine local sweep,1160,0.07,0.04
+fine sweep re-runs,60,0.2,0.53
+half-step check,160,0.52,0.53
+"error bars, dz = 3.0",5,0.0,0.13
+"error bars, dz = 2.0",5,0.01,0.3
+total,13169,5.71,0.74
+"exhaustive, whole grid at dz = 6",306735,164.76,0.78

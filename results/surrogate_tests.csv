@@ -1,0 +1,7 @@
+model,R2_test,spearman_good,top20_overlap
+as in the paper,0.736,0.045,0
+logit target,0.665,0.088,0
+P_exit x |a1|^2 x F_CZ,0.741,0.057,0
+weighted toward high G1,0.738,0.011,0
+lifetime features,0.764,0.107,0
+"local model, 5-fold on the dense sweep",,0.942,11
